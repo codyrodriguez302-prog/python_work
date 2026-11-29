@@ -1,4 +1,4 @@
-from xd import *
+
 #problem0
 """
 square_numbers=[]
@@ -116,4 +116,3 @@ for a in range(1,1000):
 
 print(g[0]*g[1]*g[2])
 """
-prime_numbers(10)
