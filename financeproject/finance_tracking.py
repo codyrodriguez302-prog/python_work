@@ -16,6 +16,13 @@ if __name__=="__main__":
         elif choise==3:
             print(f"understood, here is your balanse {track.calculate_balance()}")
         elif choise==4:
+            print(f"saving transactions")
+            track.save_data()
+            print("data saved correctly")
+        elif choise==5:
+            print("here is your transaction history")
+            print(track.load_data())
+        elif choise==6:
             print("understood, hope to see you soon")
             break
         
