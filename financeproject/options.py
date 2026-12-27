@@ -7,9 +7,11 @@ class transactions:
         self.transactions.append({"type":transaction_type, "amount":amount, "Description":description, "date":date.today().isoformat()})
     def delete_transaction(self, index,):
         try:
-            self.transactions.pop(index + 1)
+            self.transactions.pop(index - 1)
+            return True
         except IndexError:
             print(f"Theres no transaction {index} in your transactions")
+            return False
     def calculate_balance(self,):
         balance=0
         for transaction in self.transactions:
@@ -35,7 +37,7 @@ class transactions:
         except FileNotFoundError:
             print("sorry you dont have any transactions saved")
     def display_transactions(self):
-        print(self.transactions,)
+        print(self.transactions)
     def display_income(self):
         balance=0
         for data in self.transactions:
