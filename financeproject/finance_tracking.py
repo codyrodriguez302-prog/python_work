@@ -51,6 +51,8 @@ if __name__=="__main__":
                 print(f"\nhere is the amount expended\n")
                 track.display_expenses()
             case 9:
+                track.edit_transaccion()
+            case 10:
                 choise1=input("would you like to save your transaccions?(y/n): ").strip().lower()
                 if choise1=="y":
                     track.save_data()
